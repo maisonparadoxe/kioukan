@@ -73,7 +73,7 @@ module.exports = {
     [[11], 'Paul Ochon a changé de salle deux fois.', 'Paul Pillow changed rooms twice.'],
     [[12], 'À 16 h 30, Rémi était seul dans sa salle. Il avait de la peinture plein les doigts.', 'At 4:30 pm, Remy was alone in his room. He had paint all over his fingers.'],
     [[13], 'À 16 h, Rémi et Ana étaient dans la même salle.', 'At 4 pm, Remy and Anna were in the same room.'],
-    [[14], 'Rémi est resté dans la même salle à 15 h 30 comme à 16 h.', 'Remy stayed in the same room at 3:30 pm and at 4 pm.'],
+    [[14], 'Rémi est resté dans la même salle entre 15 h 30 et 16 h.', 'Remy stayed in the same room at 3:30 pm and at 4 pm.'],
     [[15], 'À 15 h, il n’y avait personne sur le quai de chargement.', 'At 3 pm, there was nobody on the loading dock.'],
     [[16], 'Ana n’a jamais mis les pieds dans le bureau du commissaire-priseur.', 'Anna never set foot in the auctioneer’s office.']
   ],
@@ -84,7 +84,7 @@ module.exports = {
     [[3], 'À 15 h 30, Lise et Monsieur Moustache n’étaient pas ensemble.', 'At 3:30 pm, Sheila and Mr Whiskers were not together.'],
     [[4], 'À 15 h 30, Agathe et Lise étaient dans la même salle.', 'At 3:30 pm, Agatha and Sheila were in the same room.'],
     [[5], 'À 15 h, Agathe et Ginette Pépite n’étaient pas ensemble.', 'At 3 pm, Agatha and Goldie Nugget were not together.'],
-    [[13, 6], 'À 15 h comme à 16 h, Agathe et le chat étaient dans la même salle. Elle lui grattait déjà les oreilles.', 'At 3 pm and at 4 pm, Agatha and the cat were in the same room. She was already scratching his ears.'],
+    [[13, 6], 'À 15 h et à 16 h, Agathe et le chat étaient dans la même salle. Elle lui grattait déjà les oreilles.', 'At 3 pm and at 4 pm, Agatha and the cat were in the same room. She was already scratching his ears.'],
     [[7], 'À 15 h, Lise et Ginette étaient dans la même salle.', 'At 3 pm, Sheila and Goldie were in the same room.'],
     [[8], 'À 16 h, personne dans le hall d’entrée.', 'At 4 pm, nobody in the entrance hall.'],
     [[9], 'À 16 h 30, Ginette et Monsieur Moustache étaient dans la même salle. Il a éternué sur son vison.', 'At 4:30 pm, Goldie and Mr Whiskers were in the same room. He sneezed on her mink.'],
@@ -130,12 +130,12 @@ module.exports = {
     [[14], 'Paul Ochon a changé de salle quatre fois.', 'Paul Pillow changed rooms four times.'],
     [[15], 'À 15 h, personne sur le quai de chargement.', 'At 3 pm, nobody on the loading dock.'],
     [[16], 'À 16 h 30, le bureau du commissaire-priseur était vide.', 'At 4:30 pm, the auctioneer’s office was empty.'],
-    [[17], 'Rémi est resté dans la même salle à 16 h 30 comme à 17 h.', 'Remy stayed in the same room at 4:30 pm and at 5 pm.'],
+    [[17], 'Rémi est resté dans la même salle entre 16 h 30 et 17 h.', 'Remy stayed in the same room at 4:30 pm and at 5 pm.'],
     [[18], 'Rémi n’a jamais mis les pieds dans le bureau du commissaire-priseur.', 'Remy never set foot in the auctioneer’s office.'],
     [[19], 'Rémi est passé par la salle des ventes 1.', 'Remy went through saleroom 1.']
   ],
   51: [
-    [[25, 0], 'Lise Défait est restée dans la même salle à 15 h comme à 15 h 30. En tout, elle a changé de salle deux fois.', 'Sheila Sheets stayed in the same room at 3 pm and at 3:30 pm. In all, she changed rooms twice.'],
+    [[25, 0], 'Lise Défait est restée dans la même salle entre 15 h et 15 h 30. En tout, elle a changé de salle deux fois.', 'Sheila Sheets stayed in the same room at 3 pm and at 3:30 pm. In all, she changed rooms twice.'],
     [[1], 'À 17 h 30, Lise et Jacques Teil étaient dans la même salle.', 'At 5:30 pm, Sheila and Tom Collins were in the same room.'],
     [[2], 'Agathe Crispie a changé de salle deux fois.', 'Agatha Crispy changed rooms twice.'],
     [[3], 'Agathe est passée par la salle des ventes 2.', 'Agatha went through saleroom 2.'],
@@ -151,7 +151,7 @@ module.exports = {
     [[19], 'Ana n’a jamais mis les pieds dans la réserve.', 'Anna never set foot in the storeroom.'],
     [[20], 'Agathe est passée par le hall d’entrée.', 'Agatha went through the entrance hall.'],
     [[21], 'Ana a changé de salle entre 15 h et 15 h 30.', 'Anna changed rooms between 3 pm and 3:30 pm.'],
-    [[22], 'Barnabé est resté dans la même salle à 15 h comme à 15 h 30. Un gardien, ça garde.', 'Barnaby stayed in the same room at 3 pm and at 3:30 pm. A watchman watches.'],
+    [[22], 'Barnabé est resté dans la même salle entre 15 h et 15 h 30. Un gardien, ça garde.', 'Barnaby stayed in the same room at 3 pm and at 3:30 pm. A watchman watches.'],
     [[24], 'Jacques Teil a changé de salle entre 15 h 30 et 16 h.', 'Tom Collins changed rooms between 3:30 pm and 4 pm.']
   ]
 };

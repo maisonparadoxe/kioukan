@@ -8,7 +8,7 @@ module.exports = {
     [[5], 'À 20 h 30, Julie était seule dans sa pièce.', 'At 8:30 pm, Julie was alone in her room.'],
     [[6], 'Basile Bouture a changé de pièce deux fois. Il a de la terre jusqu’aux genoux.', 'Bud Cutting changed rooms twice. He has mud up to his knees.'],
     [[7], 'Basile est passé par le grand salon, en laissant des traces de bottes sur le tapis.', 'Bud went through the grand salon, leaving boot prints on the carpet.'],
-    [[9], 'Le marquis est resté dans la même pièce à 20 h comme à 20 h 30. Il digérait.', 'The marquis stayed in the same room at 8 pm and at 8:30 pm. He was digesting.']
+    [[9], 'Le marquis est resté dans la même pièce entre 20 h et 20 h 30. Il digérait.', 'The marquis stayed in the same room at 8 pm and at 8:30 pm. He was digesting.']
   ],
   53: [
     [[3, 0], 'Le grand salon est resté vide à 21 h, puis encore à 21 h 30.', 'The grand salon stayed empty at 9 pm, and again at 9:30 pm.'],
@@ -65,7 +65,7 @@ module.exports = {
     [[1], '« À 22 h, Basile et moi étions dans la même pièce. Il m’a montré une verrue. »', '“At 10 pm, Bud and I were in the same room. He showed me a wart.”'],
     [[2], '« À 20 h, Lucie et moi étions dans la même pièce. »', '“At 8 pm, Lucy and I were in the same room.”'],
     [[3], '« À 20 h, j’étais dans la crypte. Il y pousse de très beaux champignons. »', '“At 8 pm, I was in the crypt. Lovely mushrooms grow there.”'],
-    [[4], '« Je suis resté dans la même pièce à 20 h 30 comme à 21 h. »', '“I stayed in the same room at 8:30 pm and at 9 pm.”'],
+    [[4], '« Je suis resté dans la même pièce entre 20 h 30 et 21 h. »', '“I stayed in the same room at 8:30 pm and at 9 pm.”'],
     [[5], '« À 21 h 30, Lucie et moi n’étions pas ensemble. »', '“At 9:30 pm, Lucy and I were not together.”'],
     [[6], '« À 20 h, j’étais dans le grand salon, à surveiller le marquis. »', '“At 8 pm, I was in the grand salon, keeping an eye on the marquis.”'],
     [[7], '« À 20 h 30, le marquis et moi n’étions pas ensemble. »', '“At 8:30 pm, the marquis and I were not together.”'],
@@ -77,11 +77,11 @@ module.exports = {
     [[13], 'Le marquis est passé par sa chambre.', 'The marquis went through his bedroom.'],
     [[14], 'Lucie est passée par la cuisine.', 'Lucy went through the kitchen.'],
     [[15], 'Le docteur Cament n’a pas bougé de la soirée.', 'Dr Cation did not move all evening.'],
-    [[16], 'Lucie est restée dans la même pièce à 21 h 30 comme à 22 h.', 'Lucy stayed in the same room at 9:30 pm and at 10 pm.'],
-    [[17], 'Lucie est restée dans la même pièce à 22 h comme à 22 h 30.', 'Lucy stayed in the same room at 10 pm and at 10:30 pm.'],
-    [[18], 'Basile est resté dans la même pièce à 21 h 30 comme à 22 h.', 'Bud stayed in the same room at 9:30 pm and at 10 pm.'],
+    [[16], 'Lucie est restée dans la même pièce entre 21 h 30 et 22 h.', 'Lucy stayed in the same room at 9:30 pm and at 10 pm.'],
+    [[17], 'Lucie est restée dans la même pièce entre 22 h et 22 h 30.', 'Lucy stayed in the same room at 10 pm and at 10:30 pm.'],
+    [[18], 'Basile est resté dans la même pièce entre 21 h 30 et 22 h.', 'Bud stayed in the same room at 9:30 pm and at 10 pm.'],
     [[19], 'À 22 h, la chapelle était vide.', 'At 10 pm, the chapel was empty.'],
-    [[20], 'Le marquis est resté dans la même pièce à 20 h comme à 20 h 30.', 'The marquis stayed in the same room at 8 pm and at 8:30 pm.'],
+    [[20], 'Le marquis est resté dans la même pièce entre 20 h et 20 h 30.', 'The marquis stayed in the same room at 8 pm and at 8:30 pm.'],
     [[21], 'À 21 h, la chapelle était vide.', 'At 9 pm, the chapel was empty.'],
     [[22], 'À 20 h 30, personne dans la galerie des portraits.', 'At 8:30 pm, nobody in the portrait gallery.']
   ],
