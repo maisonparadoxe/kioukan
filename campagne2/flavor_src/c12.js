@@ -9,7 +9,7 @@ module.exports = {
     [[5], 'À 19 h, Cécile était seule dans sa pièce, à lire un roman d’Agathe Crispie.', 'At 7 pm, Cecily was alone in her room, reading an Agatha Crispy novel.'],
     [[6], 'À 19 h, personne au chenil. Les chiens dormaient.', 'At 7 pm, nobody in the kennels. The dogs were asleep.'],
     [[7, 11], 'À 20 h, il n’y avait personne dans la salle commune, ni dans la chapelle.', 'At 8 pm, there was nobody in the common room, nor in the chapel.'],
-    [[16], 'Frère Bernard est resté dans la même pièce entre 21 h et 21 h 30.', 'Brother Bernard stayed in the same room at 9 pm and at 9:30 pm.'],
+    [[16], 'Frère Bernard était au même endroit à 21 h et à 21 h 30.', 'Brother Bernard stayed in the same room at 9 pm and at 9:30 pm.'],
     [[19], 'À 21 h, le capitaine et Cécile n’étaient pas ensemble.', 'At 9 pm, the captain and Cecily were not together.'],
     [[20], 'Frère Bernard n’a jamais mis les pieds dans la salle commune. Il préfère le silence.', 'Brother Bernard never set foot in the common room. He prefers silence.']
   ],
@@ -21,9 +21,9 @@ module.exports = {
     [[6], 'À 19 h, le professeur Tumulus et Cécile étaient dans la même pièce.', 'At 7 pm, Professor Barrow and Cecily were in the same room.'],
     [[7], 'À 19 h 30, le professeur et Cécile n’étaient pas ensemble.', 'At 7:30 pm, the professor and Cecily were not together.'],
     [[8], 'Le professeur a changé de pièce entre 19 h et 19 h 30.', 'The professor changed rooms between 7 pm and 7:30 pm.'],
-    [[9], 'Ernest est resté dans la même pièce entre 21 h et 21 h 30.', 'Ernest stayed in the same room at 9 pm and at 9:30 pm.'],
-    [[10], 'Marcel Hélice est resté dans la même pièce entre 21 h et 21 h 30.', 'Rusty Propp stayed in the same room at 9 pm and at 9:30 pm.'],
-    [[15], 'Cécile est restée dans la même pièce entre 19 h 30 et 20 h.', 'Cecily stayed in the same room at 7:30 pm and at 8 pm.'],
+    [[9], 'Ernest était au même endroit à 21 h et à 21 h 30.', 'Ernest stayed in the same room at 9 pm and at 9:30 pm.'],
+    [[10], 'Marcel Hélice était au même endroit à 21 h et à 21 h 30.', 'Rusty Propp stayed in the same room at 9 pm and at 9:30 pm.'],
+    [[15], 'Cécile était au même endroit à 19 h 30 et à 20 h.', 'Cecily stayed in the same room at 7:30 pm and at 8 pm.'],
     [[16], 'À 20 h, le professeur était seul dans sa pièce, à parler à son scarabée.', 'At 8 pm, the professor was alone in his room, talking to his scarab.'],
     [[17], 'À 20 h, la cave à fromages était vide.', 'At 8 pm, the cheese cellar was empty.']
   ],
@@ -36,7 +36,7 @@ module.exports = {
     [[7], 'À 19 h 30, le capitaine était seul dans sa pièce.', 'At 7:30 pm, the captain was alone in his room.'],
     [[8], 'À 19 h, le capitaine et le professeur étaient dans la même pièce. Ils parlaient de momies et de tempêtes.', 'At 7 pm, the captain and the professor were in the same room. They were talking about mummies and storms.'],
     [[9, 13, 14], 'Pia n’a mis les pieds ni dans la cuisine, ni dans la salle commune, ni dans la chapelle.', 'Pia set foot neither in the kitchen, nor in the common room, nor in the chapel.'],
-    [[10], '« Je n’ai pas bougé entre 19 h et 19 h 30 : je priais », se souvient Frère Bernard.', '“I didn’t move at 7 pm or at 7:30 pm: I was praying,” Brother Bernard remembers.'],
+    [[10], '« J’étais au même endroit à 19 h et à 19 h 30 : je priais », se souvient Frère Bernard.', '“I didn’t move at 7 pm or at 7:30 pm: I was praying,” Brother Bernard remembers.'],
     [[12], 'Le professeur n’a jamais mis les pieds dans le dortoir.', 'The professor never set foot in the dormitory.']
   ],
   76: [
@@ -70,7 +70,7 @@ module.exports = {
     [[14, 17], 'Le capitaine est passé par le chenil et par la chapelle.', 'The captain went through the kennels and the chapel.'],
     [[16], 'À 19 h, Paola et le capitaine n’étaient pas ensemble.', 'At 7 pm, Paola and the captain were not together.'],
     [[20, 18], 'Ana n’a pas bougé : même pièce à 19 h, à 19 h 30 et à 20 h.', 'Anna didn’t budge: same room at 7 pm, 7:30 pm and 8 pm.'],
-    [[19], 'Marcel est resté dans la même pièce entre 19 h 30 et 20 h.', 'Rusty stayed in the same room at 7:30 pm and at 8 pm.']
+    [[19], 'Marcel était au même endroit à 19 h 30 et à 20 h.', 'Rusty stayed in the same room at 7:30 pm and at 8 pm.']
   ],
   78: [
     [[0], '« À 21 h 30, Frère Bernard et moi étions dans la même pièce. »', '“At 9:30 pm, Brother Bernard and I were in the same room.”'],
@@ -83,7 +83,7 @@ module.exports = {
     [[7], '« À 19 h 30, Cécile et moi étions dans la même pièce. »', '“At 7:30 pm, Cecily and I were in the same room.”'],
     [[8], '« Je n’ai jamais mis les pieds dans la salle commune. »', '“I never set foot in the common room.”'],
     [[9], '« À 20 h, Ana et moi n’étions pas ensemble. »', '“At 8 pm, Anna and I were not together.”'],
-    [[10], '« Je suis resté dans la même pièce entre 20 h 30 et 21 h. »', '“I stayed in the same room at 8:30 pm and at 9 pm.”'],
+    [[10], '« J’étais au même endroit à 20 h 30 et à 21 h. »', '“I stayed in the same room at 8:30 pm and at 9 pm.”'],
     [[11], '« À 21 h 30, j’étais dans le réfectoire, à débarrasser. »', '“At 9:30 pm, I was in the refectory, clearing the tables.”'],
     [[12], '« À 20 h, Cécile et moi n’étions pas ensemble. »', '“At 8 pm, Cecily and I were not together.”'],
     [[13], '« J’ai changé de pièce entre 20 h 30 et 21 h. »', '“I changed rooms between 8:30 pm and 9 pm.”'],

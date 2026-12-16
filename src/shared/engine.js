@@ -489,7 +489,7 @@
       case 'notAt': return nm(c.s) + " n'était pas " + loc(c.r) + ' à ' + timeLabel(c.t) + '.';
       case 'together': return nm(c.a) + ' et ' + nm(c.b) + ' étaient dans la même ' + U() + ' à ' + timeLabel(c.t) + '.';
       case 'apart': return nm(c.a) + ' et ' + nm(c.b) + " n'étaient pas ensemble à " + timeLabel(c.t) + '.';
-      case 'stay': return nm(c.s) + ' est resté' + (SUSPECTS[c.s].f ? 'e' : '') + ' dans la même ' + U() + ' entre ' + timeLabel(c.t) + ' et ' + timeLabel(c.t + 1) + '.';
+      case 'stay': return nm(c.s) + ' était au même endroit à ' + timeLabel(c.t) + ' et à ' + timeLabel(c.t + 1) + '.';
       case 'move': return nm(c.s) + ' a changé de ' + U() + ' entre ' + timeLabel(c.t) + ' et ' + timeLabel(c.t + 1) + '.';
       case 'moves':
         return c.n === 0 ? nm(c.s) + " n'a pas bougé de la soirée."
@@ -897,7 +897,7 @@
       case 'apart':
         if (me(c.a) || me(c.b)) { other = me(c.a) ? c.b : c.a; return nm(other) + " et moi n'étions pas ensemble à " + timeLabel(c.t) + '.'; }
         break;
-      case 'stay': if (me(c.s)) return 'Je suis resté' + (f ? 'e' : '') + ' dans la même ' + U() + ' entre ' + timeLabel(c.t) + ' et ' + timeLabel(c.t + 1) + '.'; break;
+      case 'stay': if (me(c.s)) return 'J’étais au même endroit à ' + timeLabel(c.t) + ' et à ' + timeLabel(c.t + 1) + '.'; break;
       case 'move': if (me(c.s)) return "J'ai changé de " + U() + " entre " + timeLabel(c.t) + ' et ' + timeLabel(c.t + 1) + '.'; break;
       case 'never': if (me(c.s)) return "Je n'ai jamais mis les pieds " + loc(c.r) + ' de la soirée.'; break;
       case 'visited': if (me(c.s)) return "J'ai traversé " + the(c.r) + ' à un moment de la soirée.'; break;

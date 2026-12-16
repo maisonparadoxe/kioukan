@@ -19,10 +19,10 @@ module.exports = {
     [[1, 5], '« Et Paola était avec moi à 16 h, puis à 16 h 30. Ou était-ce Pia ? Non : Paola », ajoute-t-il.', '“And Paola was with me at 4 pm, then at 4:30 pm. Or was it Pia? No: Paola,” he adds.'],
     [[4, 6, 2], 'Paola et Lucie Fer étaient dans la même salle à 15 h 30, à 17 h et à 17 h 30.', 'Paola and Lucy Fer were in the same room at 3:30 pm, at 5 pm and at 5:30 pm.'],
     [[3], 'À 17 h 30, Paola et Agathe Crispie étaient dans la même salle.', 'At 5:30 pm, Paola and Agatha Crispy were in the same room.'],
-    [[18], 'Paola est restée dans la même salle entre 16 h et 16 h 30.', 'Paola stayed in the same room at 4 pm and at 4:30 pm.'],
+    [[18], 'Paola était au même endroit à 16 h et à 16 h 30.', 'Paola stayed in the same room at 4 pm and at 4:30 pm.'],
     [[9, 11], 'Lucie a changé de salle trois fois, sans jamais passer par la réserve.', 'Lucy changed rooms three times, without ever going through the storeroom.'],
     [[10, 20, 14], 'Pia a changé de salle deux fois ; elle est passée par la salle des ventes 2 et par le hall.', 'Pia changed rooms twice; she went through saleroom 2 and the hall.'],
-    [[17], 'Pia est restée dans la même salle entre 16 h 30 et 17 h.', 'Pia stayed in the same room at 4:30 pm and at 5 pm.'],
+    [[17], 'Pia était au même endroit à 16 h 30 et à 17 h.', 'Pia stayed in the same room at 4:30 pm and at 5 pm.'],
     [[15], 'Agathe n’a pas bougé de l’après-midi. Elle écrivait.', 'Agatha did not move all afternoon. She was writing.'],
     [[21], 'À 16 h, Agathe était seule dans sa salle.', 'At 4 pm, Agatha was alone in her room.'],
     [[12, 19], 'À 15 h, il n’y avait personne dans le hall, ni sur le quai.', 'At 3 pm, there was nobody in the hall, nor on the dock.'],
@@ -48,12 +48,12 @@ module.exports[96] = [
   [[13], 'Aria n’a jamais mis les pieds dans la salle des ventes 1.', 'Aria never set foot in saleroom 1.'],
   [[17], 'Aria n’a jamais mis les pieds dans le bureau du commissaire-priseur.', 'Aria never set foot in the auctioneer’s office.'],
   [[18], 'Aria est passée par le quai de chargement.', 'Aria went through the loading dock.'],
-  [[25], 'Aria est restée dans la même salle entre 15 h et 15 h 30.', 'Aria stayed in the same room at 3 pm and at 3:30 pm.'],
+  [[25], 'Aria était au même endroit à 15 h et à 15 h 30.', 'Aria stayed in the same room at 3 pm and at 3:30 pm.'],
   [[15], 'Lucie n’a jamais mis les pieds dans le hall d’entrée.', 'Lucy never set foot in the entrance hall.'],
   [[20], 'À 16 h, personne sur le quai de chargement.', 'At 4 pm, nobody on the loading dock.'],
   [[21], 'À 16 h, la salle des ventes 1 était vide.', 'At 4 pm, saleroom 1 was empty.'],
   [[22], 'À 17 h, maître Menvussa était seul dans sa salle.', 'At 5 pm, Mr Nott was alone in his room.'],
-  [[24], 'Maître Menvussa est resté dans la même salle entre 15 h et 15 h 30.', 'Mr Nott stayed in the same room at 3 pm and at 3:30 pm.'],
+  [[24], 'Maître Menvussa était au même endroit à 15 h et à 15 h 30.', 'Mr Nott stayed in the same room at 3 pm and at 3:30 pm.'],
   [[23], 'Agathe n’a jamais mis les pieds dans la salle des ventes 1.', 'Agatha never set foot in saleroom 1.'],
   [[26], 'À 17 h 30, la réserve était vide.', 'At 5:30 pm, the storeroom was empty.']
 ];
@@ -69,17 +69,17 @@ module.exports[97] = [
   [[9, 16], 'Ginette n’a changé de salle qu’une seule fois, et n’a jamais mis les pieds dans la réserve.', 'Goldie changed rooms only once, and never set foot in the storeroom.'],
   [[17], 'À 17 h, Ginette était seule dans sa salle.', 'At 5 pm, Goldie was alone in her room.'],
   [[11], 'À 16 h, le bureau du commissaire-priseur était vide.', 'At 4 pm, the auctioneer’s office was empty.'],
-  [[14], 'Aria est restée dans la même salle entre 16 h 30 et 17 h.', 'Aria stayed in the same room at 4:30 pm and at 5 pm.']
+  [[14], 'Aria était au même endroit à 16 h 30 et à 17 h.', 'Aria stayed in the same room at 4:30 pm and at 5 pm.']
 ];
 module.exports[98] = [
   [[0], '« À 17 h 30, je n’étais pas sur le quai de chargement. »', '“At 5:30 pm, I was not on the loading dock.”'],
-  [[1], '« Je suis restée dans la même salle entre 16 h et 16 h 30. »', '“I stayed in the same room at 4 pm and at 4:30 pm.”'],
+  [[1], '« J’étais au même endroit à 16 h et à 16 h 30. »', '“I stayed in the same room at 4 pm and at 4:30 pm.”'],
   [[2], '« À 15 h, Lucie et moi étions dans la même salle. »', '“At 3 pm, Lucy and I were in the same room.”'],
   [[3], '« Je suis passé par la salle des ventes 2. »', '“I went through saleroom 2.”'],
   [[4], '« Je suis passé par le bureau du commissaire-priseur. Pour l’enquête. »', '“I went through the auctioneer’s office. For the investigation.”'],
   [[5], '« J’ai changé de salle entre 16 h 30 et 17 h. »', '“I changed rooms between 4:30 pm and 5 pm.”'],
   [[6], '« À 17 h 30, Ana et moi étions dans la même salle. »', '“At 5:30 pm, Anna and I were in the same room.”'],
-  [[7], '« Je suis restée dans la même salle entre 15 h et 15 h 30. »', '“I stayed in the same room at 3 pm and at 3:30 pm.”'],
+  [[7], '« J’étais au même endroit à 15 h et à 15 h 30. »', '“I stayed in the same room at 3 pm and at 3:30 pm.”'],
   [[8], '« Je n’ai jamais mis les pieds dans le bureau du commissaire-priseur. »', '“I never set foot in the auctioneer’s office.”'],
   [[9], '« Je n’ai jamais mis les pieds dans la réserve. Je l’ai noté, cette fois. »', '“I never set foot in the storeroom. I wrote it down, this time.”'],
   [[10], '« À 16 h, Ana et moi n’étions pas ensemble. »', '“At 4 pm, Anna and I were not together.”'],
@@ -100,13 +100,13 @@ module.exports[98] = [
   [[25], 'À 15 h, le vestiaire était vide.', 'At 3 pm, the cloakroom was empty.']
 ];
 module.exports[99] = [
-  [[0], '« Je suis restée dans la même salle entre 16 h 30 et 17 h. »', '“I stayed in the same room at 4:30 pm and at 5 pm.”'],
+  [[0], '« J’étais au même endroit à 16 h 30 et à 17 h. »', '“I stayed in the same room at 4:30 pm and at 5 pm.”'],
   [[1], '« À 16 h 30, Rémi et moi n’étions pas ensemble. »', '“At 4:30 pm, Remy and I were not together.”'],
   [[2], '« À 15 h 30, l’inspecteur et moi étions dans la même salle. »', '“At 3:30 pm, the inspector and I were in the same room.”'],
   [[3], '« À 17 h, je n’étais pas seul. Je ne suis jamais seul, madame Lafleur. »', '“At 5 pm, I was not alone. I am never alone, Mrs Bloom.”'],
   [[4], '« J’ai changé de salle entre 15 h et 15 h 30. »', '“I changed rooms between 3 pm and 3:30 pm.”'],
-  [[5], '« Je suis resté dans la même salle entre 16 h 30 et 17 h. »', '“I stayed in the same room at 4:30 pm and at 5 pm.”'],
-  [[6], '« Je suis resté dans la même salle entre 15 h et 15 h 30. »', '“I stayed in the same room at 3 pm and at 3:30 pm.”'],
+  [[5], '« J’étais au même endroit à 16 h 30 et à 17 h. »', '“I stayed in the same room at 4:30 pm and at 5 pm.”'],
+  [[6], '« J’étais au même endroit à 15 h et à 15 h 30. »', '“I stayed in the same room at 3 pm and at 3:30 pm.”'],
   [[7], '« À 15 h, j’étais dans la salle d’exposition, à regarder la photo du collier. »', '“At 3 pm, I was in the viewing room, looking at the photo of the necklace.”'],
   [[8], '« À 17 h, j’étais seul dans ma salle. »', '“At 5 pm, I was alone in my room.”'],
   [[9], '« Je n’ai jamais mis les pieds dans la salle d’exposition. »', '“I never set foot in the viewing room.”'],
@@ -136,7 +136,7 @@ module.exports[100] = [
   [[3], '« À 16 h 30, je n’étais pas dans la salle des ventes 1. »', '“At 4:30 pm, I was not in saleroom 1.”'],
   [[4], '« Je n’ai jamais mis les pieds dans la salle des ventes 2. »', '“I never set foot in saleroom 2.”'],
   [[5], '« Je suis passée par la salle d’exposition. Pour revoir mes bijoux une dernière fois. »', '“I went through the viewing room. To see my jewels one last time.”'],
-  [[6], '« Je suis resté dans la même salle entre 15 h et 15 h 30. »', '“I stayed in the same room at 3 pm and at 3:30 pm.”'],
+  [[6], '« J’étais au même endroit à 15 h et à 15 h 30. »', '“I stayed in the same room at 3 pm and at 3:30 pm.”'],
   [[7], '« À 15 h, j’étais dans le hall d’entrée. »', '“At 3 pm, I was in the entrance hall.”'],
   [[8], '« À 16 h, Ernest et moi n’étions pas ensemble. »', '“At 4 pm, Ernest and I were not together.”'],
   [[9], '« Je n’ai jamais mis les pieds au vestiaire, madame. »', '“I never set foot in the cloakroom, madam.”'],
@@ -151,7 +151,7 @@ module.exports[100] = [
   [[15], 'Ernest est passé par le quai de chargement.', 'Ernest went through the loading dock.'],
   [[18], 'Ernest n’a pas bougé de l’après-midi.', 'Ernest did not move all afternoon.'],
   [[16], 'La Comtesse n’a jamais mis les pieds dans le bureau du commissaire-priseur.', 'The Countess never set foot in the auctioneer’s office.'],
-  [[20], 'La Comtesse est restée dans la même salle entre 16 h et 16 h 30.', 'The Countess stayed in the same room at 4 pm and at 4:30 pm.'],
+  [[20], 'La Comtesse était au même endroit à 16 h et à 16 h 30.', 'The Countess stayed in the same room at 4 pm and at 4:30 pm.'],
   [[19], 'À 17 h 30, la Comtesse et Rémi étaient dans la même salle.', 'At 5:30 pm, the Countess and Remy were in the same room.'],
   [[23], 'À 15 h, la salle des ventes 2 était vide.', 'At 3 pm, saleroom 2 was empty.'],
   [[25], 'Rémi n’a pas bougé de l’après-midi.', 'Remy did not move all afternoon.']
